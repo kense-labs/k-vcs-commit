@@ -1,6 +1,6 @@
 # k-vcs-commit
 
-K0926 · 提交对象读取 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0926 · 提交对象读取 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 Git 提交对象解析器，解析 tree、parent 计数、author 与空行后的非空提交说明，拒绝缺失 tree 或无提交信息的损坏对象。
 
@@ -11,7 +11,7 @@ Git 提交对象解析器，解析 tree、parent 计数、author 与空行后的
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vcs_commit;`：
 
 ```sh
-k add kense-labs/k-vcs-commit --version "^0.1.0"
+k add kense-labs/k-vcs-commit --version "^0.1.1"
 k lock
 k audit
 ```
