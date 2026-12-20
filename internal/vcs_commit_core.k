@@ -1,4 +1,4 @@
-namespace core;
+namespace vcs_commit_core;
 
 import std;
 

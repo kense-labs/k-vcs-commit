@@ -1,7 +1,7 @@
 namespace vcs_commit;
 
 import std;
-import .internal.core;
+import .internal.vcs_commit_core;
 
 struct CommitObj {
     ok:           bool = false,
@@ -31,11 +31,11 @@ fn read_commit(raw: const u8[:]) -> CommitObj {
         if !in_msg {
             if line.len == 0 {
                 in_msg = true;
-            } else if core::is_header_prefix(line, "tree ") {
+            } else if vcs_commit_core::is_header_prefix(line, "tree ") {
                 has_tree = true;
-            } else if core::is_header_prefix(line, "parent ") {
+            } else if vcs_commit_core::is_header_prefix(line, "parent ") {
                 parents += 1;
-            } else if core::is_header_prefix(line, "author ") {
+            } else if vcs_commit_core::is_header_prefix(line, "author ") {
                 has_author = true;
             }
         } else {
