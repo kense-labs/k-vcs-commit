@@ -1,0 +1,8 @@
+{
+  "scope": "Git 提交对象解析器，解析 tree、parent 计数、author 与空行后的非空提交说明，拒绝缺失 tree 或无提交信息的损坏对象。",
+  "domain": "覆盖根提交/普通提交/合并提交/缺 tree/缺 author/空提交信息共 24 组对象解析。",
+  "mutant": [
+    "    if !has_tree || !has_author {",
+    "    if !has_tree {"
+  ]
+}

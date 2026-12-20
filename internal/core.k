@@ -1,0 +1,7 @@
+namespace core;
+
+import std;
+
+fn is_header_prefix(line: const u8[:], pref: const u8[:]) -> bool {
+    return starts_with(line, pref) && line.len > pref.len;
+}
