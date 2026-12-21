@@ -10,14 +10,14 @@ struct CommitObj {
     msg_len:      i64  = 0,
 }
 
-fn commit_diagnostic(rc: i64) -> const u8[:] {
+inline fn commit_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "missing_required_commit_header"; }
     if rc == 2 { return "empty_commit_message"; }
     return "unknown_error";
 }
 
-fn read_commit(raw: const u8[:]) -> CommitObj {
+inline fn read_commit(raw: const u8[:]) -> CommitObj {
     var pos: i64 = 0;
     var has_tree = false;
     var has_author = false;
